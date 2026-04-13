@@ -7,8 +7,8 @@
 
 # CSS:
 
-![CSS](imagenesreadme/ccs1.png)
-![CSS2](imagenesreadme/ccs2.png)
+![CSS](imagenesreadme/css1.png)
+![CSS2](imagenesreadme/css2.png)
 
 # Apartados 1 y 2 JS
 ![apartados12](imagenesreadme/apartado1y2js.png)
