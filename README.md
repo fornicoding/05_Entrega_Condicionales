@@ -1,11 +1,23 @@
-# javascript-sandbox
+# Entrega Condicionales
+***
 
-Para la parte de cada módulo en la que te planteamos ejercicios con JavaScript puedes usar este sandbox.
+# HTML:
 
-Pasos:
+![HTML](imagenesreadme/html.png)
 
-- Clonate el proyecto.
-- Instala las dependencias con `npm install`.
-- Ejecuta el sandbox con `npm run dev`.
-- Abre el navegador en `http://localhost:5173/` (si ese puerto no te funciona, mira en la consola donde has hecho el build, puede que este ocupado y se haya abierto en otro puerto).
-- Puedes empezar a meter tu código en el fichero:
+# CSS:
+
+![CSS](imagenesreadme/ccs1.png)
+![CSS2](imagenesreadme/ccs2.png)
+
+# Apartados 1 y 2 JS
+![apartados12](imagenesreadme/apartado1y2js.png)
+
+# Apartados 3 y 4 JS
+![apartados345](imagenesreadme/apartados3y4js.png)
+
+# Apartados 4, 5 y 6 JS
+![apartados67](imagenesreadme/apartados456js.png)
+
+# Apartado opcional
+![apartadoopcionaljs](imagenesreadme/apartadoopcionals.png)

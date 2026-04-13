@@ -41,6 +41,9 @@ h1 {
   margin: 0 auto;
   padding: 2rem;
   text-align: center;
+
+  /* Apartado 7 */
+  display: grid;
 }
 
 .logo {
@@ -94,4 +97,18 @@ button:focus-visible {
   button {
     background-color: #f9f9f9;
   }
+}
+
+/* Apartado 6 y 7 */
+
+#btn-nuevaPartida {
+  display: none;
+}
+
+#imagenCarta {
+  border-radius: 8%;
+}
+
+#btn-loQuePudoHaberPasado {
+  display: none;
 }
