@@ -20,4 +20,4 @@
 ![apartados67](imagenesreadme/apartados456js.png)
 
 # Apartado opcional
-![apartadoopcionaljs](imagenesreadme/apartadoopcionals.png)
+![apartadoopcionaljs](imagenesreadme/apartadoopcional.png)
