@@ -20,4 +20,7 @@
 ![apartados67](imagenesreadme/apartados456js.png)
 
 # Apartado opcional
-![apartadoopcionaljs](imagenesreadme/apartadoopcional.png)
+![apartadoopcionaljs](imagenesreadme/apartadoopcionaljs.png)
+
+# Resultado
+![resultado](imagenesreadme/juegodel7ymedio.png)
