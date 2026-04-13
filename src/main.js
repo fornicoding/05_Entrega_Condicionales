@@ -129,15 +129,15 @@ function nuevaPartida() {
 
 // Apartado opcional
 
-const loQueHubiesePadado = document.getElementById("btn-loQuePudoHaberPasado");
-loQueHubiesePadado.addEventListener("click", ()=> verFuturoPosible());
+const loQueHubiesePasado = document.getElementById("btn-loQuePudoHaberPasado");
+loQueHubiesePasado.addEventListener("click", ()=> verFuturoPosible());
 
 function mostrarLoPosible () {
-    loQueHubiesePadado.style.display = "block";
+    loQueHubiesePasado.style.display = "block";
 
 }
 
 function verFuturoPosible () {
     mostrarCarta(dameCarta());
-    loQueHubiesePadado.style.display = "none";
+    loQueHubiesePasado.style.display = "none";
 }
